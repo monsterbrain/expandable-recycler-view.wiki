@@ -4,6 +4,7 @@ Make sure you have gone through the Setup.
 - Movie Genre Listing
 - Movies inside each genre on expansion
 
+## Here we Go
 1. Create **Movie Model** Class
 ```kotlin
 class Movie(private val title: String?) : Parcelable {
