@@ -45,4 +45,5 @@ class MovieListAdapter(list: List<ExpandableGroup<Movie>>):
     }
 ```
 
+## [Next : Finishing Up](https://github.com/monsterbrain/expandable-recycler-view/wiki/Movie-Genre-Sample-Part-3:-Show)
 Now It's just a matter of providing data to the Adapter and assigning to recyclerview.
