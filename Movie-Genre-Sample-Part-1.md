@@ -56,3 +56,5 @@ class MovieViewHolder(itemView: View) : ChildViewHolder(itemView) {
     }
 }
 ```
+
+## [Part 2: List Adapter](https://github.com/monsterbrain/expandable-recycler-view/wiki/Movie-Genre-Sample-Part-2)
