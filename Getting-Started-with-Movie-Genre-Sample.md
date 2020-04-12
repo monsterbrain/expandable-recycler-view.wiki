@@ -11,4 +11,9 @@ class Movie(private val title: String?) : Parcelable {
 }
 ```
 2. Create **Movie Genre** Expandable group Class
-
+```kotlin
+class Genre(
+    val name: String?,
+    val movieList: List<Movie?>?
+) : ExpandableGroup<Movie?>(name, movieList)
+```
